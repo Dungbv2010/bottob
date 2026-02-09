@@ -1,0 +1,15 @@
+# ENV
+.env
+
+# DB
+users.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# OS
+.DS_Store
